@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Alamyazid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid white;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            opacity: 0.9;
+        }
+
+        .section {
+            margin-top: 25px;
+        }
+
+        .section h2 {
+            margin-bottom: 10px;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.15);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        @media(max-width:600px){
+            .container {
+                margin: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="profile">
+        <img src="https://via.placeholder.com/120" alt="Foto Profil">
+        <h1>Alamyazid</h1>
+        <p>Batu Merah, 27 September 1996</p>
+    </div>
+
+    <div class="section">
+        <h2>Tentang Saya</h2>
+        <div class="card">
+            <p>Saya adalah seorang yang tertarik di bidang teknologi, pengembangan web, dan sistem API. Memiliki pengalaman dalam pengolahan data, backend development, dan automasi sistem.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Keahlian</h2>
+        <div class="card">
+            <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>PHP & Laravel</li>
+                <li>Node.js & API Development</li>
+                <li>VPS & Server Management</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Kontak</h2>
+        <div class="card">
+            <p>Email: emailkamu@example.com</p>
+            <p>WhatsApp: 08xxxxxxxxxx</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Alamyazid</p>
+    </div>
+</div>
+
+</body>
+</html>
